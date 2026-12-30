@@ -1,0 +1,71 @@
+
+class Warrior:
+    def special_move(self):
+        print("Warrior swings a mighty sword!")
+
+
+class Mage:
+    def special_move(self):
+        print("Mage casts a powerful spell!")
+
+
+class Archer:
+    def special_move(self):
+        print("Archer shoots a precise arrow!")
+
+
+# Function that calls special_move()
+def perform_move(character):
+    character.special_move()
+
+
+warrior = Warrior()
+mage = Mage()
+archer = Archer()
+
+characters = [warrior, mage, archer]
+
+for character in characters:
+    perform_move(character)
+
+
+
+class HealthPotion:
+    def use(self):
+        print("You regain 50 HP!")
+
+
+class ManaPotion:
+    def use(self):
+        print("You restore 30 MP!")
+
+
+class SpeedBoost:
+    def use(self):
+        print("Your speed increases for 10 seconds!")
+
+
+def apply_item(item):
+    item.use()
+
+
+health = HealthPotion()
+mana = ManaPotion()
+speed = SpeedBoost()
+
+potions = [health, mana, speed]
+
+for item in potions:
+    apply_item(item)
+
+
+#Activity5
+
+#1. All the methods have the same purpose of performing an action, but their behavior or output depends on the object calling them.
+
+#2. This activity shows polymorphism because different characters and items can use the same method but produce different results depending on their class.
+
+#3. Other examples include:
+#- Different weapons having different attack styles.
+#- Different vehicles having different movement speeds.
+#- Different pets having unique abilities when using the same skill.
